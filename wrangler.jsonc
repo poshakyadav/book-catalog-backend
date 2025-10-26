@@ -7,9 +7,17 @@
 	"name": "book-catalog-backend",
 	"main": "src/index.ts",
 	"compatibility_date": "2025-10-24",
+	"compatibility_flags": ["nodejs_compat_v2"],
 	"observability": {
 		"enabled": true
-	}
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "book-catalog-db",
+			"database_id": "61c0e685-5fcc-4e26-95a7-a673b7897b89"
+		}
+	]
 	/**
 	 * Smart Placement
 	 * Docs: https://developers.cloudflare.com/workers/configuration/smart-placement/#smart-placement
